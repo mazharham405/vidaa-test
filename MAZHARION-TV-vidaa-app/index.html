@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>
+      // Android TV app (MainActivity adds MZTV-TV): lay out at 1280px wide (desktop layout) scaled to the screen,
+      // with 17px root text (index.css html.tv) so text and icons read from the couch, and overscan margins
+      if (/MZTV-TV/.test(navigator.userAgent) || "1" === "1") {
+        document.querySelector('meta[name=viewport]').setAttribute("content", "width=1280");
+        document.documentElement.classList.add("tv");
+      }
+    </script>
+    <meta name="theme-color" content="#0b1220" />
+    <link rel="icon" href="./brand.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="description" content="MAZHARION TV: live television from around the world." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Cinzel:wght@600&display=swap" rel="stylesheet" />
+    <title>MAZHARION TV</title>
+    
+  </head>
+  <body>
+    <div id="root"></div>
+    <script crossorigin id="vite-legacy-polyfill" src="./assets/polyfills-legacy-CCRKB-Vh.js"></script>
+    <script crossorigin id="vite-legacy-entry" data-src="./assets/index-legacy-C-UXfO5H.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+  </body>
+</html>
