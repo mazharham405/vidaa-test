@@ -1,0 +1,17 @@
+{
+  "name": "MAZHARION TV",
+  "short_name": "MAZHARION",
+  "description": "Live television from around the world, organized by country, language and category.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a1f7a",
+  "theme_color": "#0a1f7a",
+  "categories": ["entertainment", "news"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
