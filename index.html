@@ -27,14 +27,18 @@
     <div id="root"><div style="color:#fff;background:#0b1220;font:24px sans-serif;padding:40px;min-height:100vh">Loading MAZHARION TV...</div></div>
     <script>
       // VIDAA build: show start-up errors on screen (old TV browsers give no other way to see them)
-      if ("1" === "1") window.onerror = function (msg, src, line) {
-        var d = document.createElement("div");
-        d.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#400;color:#fff;font:18px monospace;padding:12px;white-space:pre-wrap";
-        d.textContent = "ERROR: " + msg + "\n" + (src || "") + ":" + line + "\n" + navigator.userAgent;
-        document.body.appendChild(d);
-      };
+      if ("1" === "1") {
+        window.mztvError = function (text) {
+          var d = document.createElement("div");
+          d.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#400;color:#fff;font:18px monospace;padding:12px;white-space:pre-wrap;max-height:40vh;overflow:hidden";
+          d.textContent = "ERROR: " + text;
+          document.body.appendChild(d);
+        };
+        window.onerror = function (msg, src, line) { window.mztvError(msg + "\n" + (src || "") + ":" + line + "\n" + navigator.userAgent); };
+        window.addEventListener("unhandledrejection", function (e) { var r = e.reason; window.mztvError("Promise: " + (r && (r.stack || r.message) || r)); });
+      }
     </script>
     <script crossorigin id="vite-legacy-polyfill" src="./assets/polyfills-legacy-CrsxEb6p.js"></script>
-    <script crossorigin id="vite-legacy-entry" data-src="./assets/index-legacy-C1KBZRaK.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+    <script crossorigin id="vite-legacy-entry" data-src="./assets/index-legacy-DgMYdUFT.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
   </body>
 </html>
