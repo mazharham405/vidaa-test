@@ -9,6 +9,8 @@
       if (/MZTV-TV/.test(navigator.userAgent) || "1" === "1") {
         document.querySelector('meta[name=viewport]').setAttribute("content", "width=1280");
         document.documentElement.classList.add("tv");
+        // old TV browsers (Chromium < 57) have no CSS grid: index.css has flex fallbacks under html.nogrid
+        if (!(window.CSS && CSS.supports && CSS.supports("display", "grid"))) document.documentElement.classList.add("nogrid");
       }
     </script>
     <meta name="theme-color" content="#0b1220" />
@@ -29,16 +31,20 @@
       // VIDAA build: show start-up errors on screen (old TV browsers give no other way to see them)
       if ("1" === "1") {
         window.mztvError = function (text) {
-          var d = document.createElement("div");
-          d.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#400;color:#fff;font:18px monospace;padding:12px;white-space:pre-wrap;max-height:40vh;overflow:hidden";
-          d.textContent = "ERROR: " + text;
-          document.body.appendChild(d);
+          var box = document.getElementById("mztv-err");
+          if (!box) {
+            box = document.createElement("div"); box.id = "mztv-err";
+            box.style.cssText = "position:fixed;left:0;right:0;top:0;z-index:99999;background:#400;color:#fff;font:18px monospace;padding:12px;white-space:pre-wrap;max-height:50vh;overflow:hidden";
+            document.body.appendChild(box);
+            box.textContent = "screen " + window.innerWidth + "x" + window.innerHeight + " dpr " + window.devicePixelRatio + " grid " + !!(window.CSS && CSS.supports && CSS.supports("display", "grid")) + " fetch " + (typeof fetch);
+          }
+          box.textContent += (box.textContent ? "\n" : "") + "ERROR: " + text;
         };
         window.onerror = function (msg, src, line) { window.mztvError(msg + "\n" + (src || "") + ":" + line + "\n" + navigator.userAgent); };
         window.addEventListener("unhandledrejection", function (e) { var r = e.reason; window.mztvError("Promise: " + (r && (r.stack || r.message) || r)); });
       }
     </script>
     <script crossorigin id="vite-legacy-polyfill" src="./assets/polyfills-legacy-CrsxEb6p.js"></script>
-    <script crossorigin id="vite-legacy-entry" data-src="./assets/index-legacy-DgMYdUFT.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+    <script crossorigin id="vite-legacy-entry" data-src="./assets/index-legacy-CPoFDyNm.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
   </body>
 </html>
