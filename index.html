@@ -24,7 +24,16 @@
     
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div style="color:#fff;background:#0b1220;font:24px sans-serif;padding:40px;min-height:100vh">Loading MAZHARION TV...</div></div>
+    <script>
+      // VIDAA build: show start-up errors on screen (old TV browsers give no other way to see them)
+      if ("1" === "1") window.onerror = function (msg, src, line) {
+        var d = document.createElement("div");
+        d.style.cssText = "position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#400;color:#fff;font:18px monospace;padding:12px;white-space:pre-wrap";
+        d.textContent = "ERROR: " + msg + "\n" + (src || "") + ":" + line + "\n" + navigator.userAgent;
+        document.body.appendChild(d);
+      };
+    </script>
     <script crossorigin id="vite-legacy-polyfill" src="./assets/polyfills-legacy-CCRKB-Vh.js"></script>
     <script crossorigin id="vite-legacy-entry" data-src="./assets/index-legacy-C-UXfO5H.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
   </body>
