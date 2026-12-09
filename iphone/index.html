@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>
+      // Android TV app (MainActivity adds MZTV-TV): lay out at 1280px wide (desktop layout) scaled to the screen,
+      // with 17px root text (index.css html.tv) so text and icons read from the couch, and overscan margins
+      if (/MZTV-TV/.test(navigator.userAgent) || "%VITE_TV%" === "1") {
+        document.querySelector('meta[name=viewport]').setAttribute("content", "width=1280");
+        document.documentElement.classList.add("tv");
+        // old TV browsers (Chromium < 57) have no CSS grid: index.css has flex fallbacks under html.nogrid
+        if (!(window.CSS && CSS.supports && CSS.supports("display", "grid"))) document.documentElement.classList.add("nogrid");
+      }
+    </script>
+    <script>if ("1" === "1") document.documentElement.classList.add("ios");</script>
+    <meta name="theme-color" content="#0b1220" />
+    <link rel="icon" href="./brand.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="MAZHARION" />
+    <meta name="description" content="MAZHARION TV: live television from around the world." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Cinzel:wght@600&display=swap" rel="stylesheet" />
+    <title>MAZHARION TV</title>
+    <script type="module" crossorigin src="./assets/index-COefXv2s.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CjazD5CY.css">
+  </head>
+  <body>
+    <div id="root"><div style="color:#fff;background:#0b1220;font:24px sans-serif;padding:40px;min-height:100vh">Loading MAZHARION TV...</div></div>
+    <script>
+      // VIDAA build: show start-up errors on screen (old TV browsers give no other way to see them)
+      if ("%VITE_TV%" === "1") {
+        window.mztvError = function (text) {
+          var box = document.getElementById("mztv-err");
+          if (!box) {
+            box = document.createElement("div"); box.id = "mztv-err";
+            box.style.cssText = "position:fixed;left:0;right:0;top:0;z-index:99999;background:#400;color:#fff;font:18px monospace;padding:12px;white-space:pre-wrap;max-height:50vh;overflow:hidden";
+            document.body.appendChild(box);
+            box.textContent = "screen " + window.innerWidth + "x" + window.innerHeight + " dpr " + window.devicePixelRatio + " grid " + !!(window.CSS && CSS.supports && CSS.supports("display", "grid")) + " fetch " + (typeof fetch);
+          }
+          box.textContent += (box.textContent ? "\n" : "") + "ERROR: " + text;
+        };
+        window.onerror = function (msg, src, line) { window.mztvError(msg + "\n" + (src || "") + ":" + line + "\n" + navigator.userAgent); };
+        window.addEventListener("unhandledrejection", function (e) { var r = e.reason; window.mztvError("Promise: " + (r && (r.stack || r.message) || r)); });
+      }
+    </script>
+  </body>
+</html>
