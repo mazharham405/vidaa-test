@@ -1,0 +1,51 @@
+{
+  "_comment": "All IPTV-org source URLs live here. Each source lists URLs tried in order; the first that answers wins. Override the file with MAZHARION_SOURCES=/path/to/sources.json.",
+  "metadata": {
+    "channels": [
+      "https://iptv-org.github.io/api/channels.json",
+      "https://raw.githubusercontent.com/iptv-org/api/gh-pages/channels.json"
+    ],
+    "feeds": [
+      "https://iptv-org.github.io/api/feeds.json",
+      "https://raw.githubusercontent.com/iptv-org/api/gh-pages/feeds.json"
+    ],
+    "logos": [
+      "https://iptv-org.github.io/api/logos.json",
+      "https://raw.githubusercontent.com/iptv-org/api/gh-pages/logos.json"
+    ],
+    "countries": [
+      "https://iptv-org.github.io/api/countries.json",
+      "https://raw.githubusercontent.com/iptv-org/api/gh-pages/countries.json"
+    ],
+    "languages": [
+      "https://iptv-org.github.io/api/languages.json",
+      "https://raw.githubusercontent.com/iptv-org/api/gh-pages/languages.json"
+    ],
+    "categories": [
+      "https://iptv-org.github.io/api/categories.json",
+      "https://raw.githubusercontent.com/iptv-org/api/gh-pages/categories.json"
+    ]
+  },
+  "playlists": {
+    "main": [
+      "https://iptv-org.github.io/iptv/index.m3u",
+      "https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/index.m3u"
+    ],
+    "country": [
+      "https://iptv-org.github.io/iptv/index.country.m3u",
+      "https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/index.country.m3u"
+    ],
+    "language": [
+      "https://iptv-org.github.io/iptv/index.language.m3u",
+      "https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/index.language.m3u"
+    ]
+  },
+  "extra_playlists": [],
+  "epg": {
+    "_comment": "XMLTV guides (.xml or .xml.gz). IPTV-org no longer hosts ready-made guides; add guide URLs you trust here. use_playlist_header also tries the x-tvg-url found in the main playlist header.",
+    "guides": [],
+    "use_playlist_header": true,
+    "window_hours_back": 6,
+    "window_hours_ahead": 48
+  }
+}

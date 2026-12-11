@@ -1,0 +1,59 @@
+name: Daily channel list
+
+on:
+  schedule:
+    - cron: "0 9 * * *"   # every day, 09:00 UTC (04:00 Toronto)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-catalog
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Download, export and check the channel list
+        working-directory: catalog-job
+        env:
+          MAZHARION_DB: ${{ runner.temp }}/mazharion.db
+        run: |
+          pip install -q "httpx>=0.27"
+          python -m app.sync
+          mkdir -p "$RUNNER_TEMP/out"
+          python -m app.export "$RUNNER_TEMP/out/catalog.json"
+          python -m app.prune "$RUNNER_TEMP/out/catalog.json"
+          python - "$RUNNER_TEMP/out/catalog.json" <<'PY'
+          import json, sys
+          c = json.load(open(sys.argv[1], encoding="utf-8"))
+          n = len(c["channels"])
+          print("channels after check:", n)
+          if n < 2000:
+              sys.exit("Too few channels left; not publishing (sources or network problem).")
+          PY
+      - name: Publish for Android / Google TV, iPhone and VIDAA
+        run: |
+          mkdir -p catalog
+          cp "$RUNNER_TEMP/out/catalog.json" catalog/mazharion-catalog.json
+          cp "$RUNNER_TEMP/out/dead-channels.txt" catalog/dead-channels.txt
+          cp "$RUNNER_TEMP/out/catalog.json" catalog.json
+          [ -d iphone ] && cp "$RUNNER_TEMP/out/catalog.json" iphone/catalog.json
+          rm -f catalog-part-*.json
+          node catalog-job/split-catalog.mjs "$RUNNER_TEMP/out/catalog.json" .
+          git config user.name "mazharion-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A catalog catalog.json catalog-meta.json catalog-part-*.json iphone/catalog.json
+          git diff --cached --quiet && echo "No change." && exit 0
+          git commit -m "Daily channel list $(date -u +%F)"
+          git push
