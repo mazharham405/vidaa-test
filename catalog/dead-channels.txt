@@ -1,12 +1,16 @@
+PlusMaisUm.br	+MaisUm
 PlusTV.by	+TV
 scifi.ru	.sci-fi
 123tv.de	1-2-3.tv
 100AutoMotoTV.bg	100% Auto Moto TV
+100NEWS.ua	100% NEWS
 101tvAntequera.es	101tv Antequera
 101tvCadiz.es	101tv Cadiz
 101tvMalaga.es	101tv Malaga
 101tvSevilla.es	101tv Sevilla
+111TV.it	111 TV
 12tvAlicante.es	12tv Alicante
+13E.cl	13E
 13P.cl	13P
 15PlusMusic.ru	15+ Music
 15TV.mx	15TV
@@ -15,6 +19,7 @@ scifi.ru	.sci-fi
 24HorasCanarias.es	24 Horas Canarias
 24News.in	24 News
 24KZ.kz	24KZ
+28KanalaTolosa.es	28 Kanala Tolosa
 2TV.lt	2TV
 2x2.ru	2x2
 3StonesTV.ke	3 Stones TV
@@ -28,9 +33,7 @@ scifi.ru	.sci-fi
 3CatExclusiu3.es	3Cat Exclusiu 3
 4Afghanistan.fr	4 Afghanistan
 4FunDance.pl	4 Fun Dance
-4DmasNoticiasTV.py	4Dmas Noticias TV
 5Plus.mm	5 Plus
-6TVGorlovka.ru	6 TV Gorlovka
 6TVTelugu.in	6 TV Telugu
 6eren.dk	6'eren
 7News.pk	7 News
@@ -43,20 +46,19 @@ scifi.ru	.sci-fi
 APlusTV.pk	A-Plus TV
 A12TV.ci	A12 TV
 A24.ar	A24
-A24Paraguay.py	A24 Paraguay
 A2iNaija.sn	A2i Naija
 AajEntertainment.pk	Aaj Entertainment
 AajNews.pk	Aaj News
 AathavanTV.uk	Aathavan TV
 AbbTakk.pk	Abb Takk
-ABCTeleshow.pe	ABC Teleshow
-AbejalesTV.ve	AbejalesTV
 ABNNews.pk	ABN News
 AbyaYalaTV.bo	Abya Yala TV
 ACTV.tg	AC TV
+Access19.us	Access 19
+Access4PAC.us	Access 4 PAC
 AccessSacramentoChannel17.us	Access Sacramento Channel 17
+AccessTuolumne.us	Access Tuolumne
 ActiveFamily.pl	Active Family
-AcustikTV.mx	Acustik TV
 ACWUGTV.ug	ACW UG TV
 AdaTV.cy	Ada TV
 AddisTV.et	Addis TV
@@ -75,6 +77,7 @@ AfricaTV3.ng	Africa TV3
 AfriqueMedia.cm	Afrique Media
 Afrique54TV.cm	Afrique54 TV
 AfroMagicChannel.ci	Afro Magic Channel
+AfrocultureTV.ci	Afroculture TV
 AfroturkTV.tr	Afroturk TV
 AgroBrasilTV.br	AgroBrasil TV
 AgroCanal.br	AgroCanal
@@ -91,8 +94,7 @@ AlMasriyah.eg	Al Masriyah
 AlResalah.sa	Al Resalah
 AlRiyadhRadio.sa	Al Riyadh Radio
 AlSharqiya.iq	Al Sharqiya
-AlImanTV.id	Al-Iman TV
-AlManar.lb	Al-Manar
+AlJawadainTV.iq	Al-Jawadain TV
 AlNaeemTV.iq	Al-Naeem TV
 AlRafidainTV.tr	Al-Rafidain TV
 AlaToo24.kg	Ala-Too 24
@@ -109,7 +111,6 @@ AlmaTV.it	Alma TV
 AlmatyTV.kz	Almaty TV
 AlphaChannel.br	Alpha Channel
 alphaCinema.ru	alpha Cinema
-AlphaDigital.ug	Alpha Digital
 AlpoTV.al	Alpo TV
 Alsat.mk	Alsat
 AltMediaTV.py	Alt Media TV
@@ -125,17 +126,19 @@ AMC.af	AMC
 AMCLatinAmerica.us	AMC Latin America
 AmediaHit.ru	Amedia Hit
 AmediaPremium.ru	Amedia Premium
-AmericaParaguay.py	America Paraguay
+AMGATV.us	AMGA TV
 AMusicChannel.ng	AMusic Channel
 AnandWariTV.in	Anand Wari TV
 AndinaRTV.pe	Andina RTV
 AndyHaryana.in	Andy Haryana
+AnhuiTV.cn	Anhui TV
 Ani.ru	Ani
 ANIMALKINGDOM.de	ANIMAL KINGDOM
 AnimeVision.es	Anime Vision
 AnimeVisionClassics.es	Anime Vision Classics
 AnixePlus.de	Anixe +
 AnixeHDSerie.de	Anixe HD Serie
+AnjaliTV.in	Anjali TV
 ANT1.gr	ANT1
 AntaresTelevision.pe	Antares Television
 Antena1.pe	Antena 1
@@ -186,7 +189,6 @@ AtacamaTV.cl	Atacama TV
 AtambuaTV.id	Atambua TV
 AtamekenBusiness.kz	Atameken Business
 ATL26.us	ATL 26
-AtlantisRadioTV.pe	Atlantis Radio TV
 ATNBangla.bd	ATN Bangla
 ATNMusic.bd	ATN Music
 ATR.ua	ATR
@@ -195,6 +197,7 @@ ATV.at	ATV
 ATV.gn	ATV
 ATV.hu	ATV
 ATV.pk	ATV
+ATV.tr	ATV
 ATVAvrupa.tr	ATV Avrupa
 ATVSpirit.hu	ATV Spirit
 Atyray.kz	Atyray
@@ -204,6 +207,7 @@ aurLifeHD.pk	aurLife HD
 AuroraTV.us	AuroraTV
 AusbizTV.au	Ausbiz TV
 AutoPlus.ru	Auto Plus
+AVAMedia.iq	AVA Media
 AviationTV.ke	Aviation TV
 AvivaTV.hn	Aviva TV
 AVTKhyber.pk	AVT Khyber
@@ -223,8 +227,6 @@ AzMundo.mx	Az Mundo
 AznewsTV.se	Aznews TV
 AztecaDeportesNetwork.mx	Azteca Deportes Network
 AztecaInternacional.mx	Azteca Internacional
-B4UMusic.in	B4U Music
-Baby.il	Baby
 BadenTV.de	Baden TV
 BaharTV.af	Bahar TV
 BailenTV.es	Bailen TV
@@ -235,7 +237,10 @@ Band.br	Band
 BandSports.br	Band Sports
 BandNews.br	BandNews
 BanglaVision.bd	Bangla Vision
+BaniVision.do	Bani Vision
+BantenTV.id	Banten TV
 BarinasTV.ve	Barinas TV
+BatamTV.id	Batam TV
 BATV.us	BATV
 BATVGovernmentTV.us	BATV Government TV
 BayresTV.ar	Bayres TV
@@ -276,8 +281,8 @@ BBCUHD4.uk	BBC UHD 4
 BDTelevision.gt	BD Television
 BDNBadalona.es	BDN Badalona
 BebTV.cg	Beb TV
-beINSportsEnglish2.qa	beIN Sports English 2
 BelRTL.be	Bel RTL
+BelleAmie.rs	Belle Amie
 BelsatTV.pl	Belsat TV
 BenguturkTV.tr	Benguturk TV
 BerenteTV.hu	Berente TV
@@ -298,6 +303,8 @@ BhaktiPlay.in	Bhakti Play
 BharatSamachar.in	Bharat Samachar
 BHRT.ba	BHRT
 BHT1.ba	BHT 1
+BIGCivicChannel.us	BIG Civic Channel
+BIGCommunityChannel.us	BIG Community Channel
 BigPlanet.ru	Big Planet
 BilimIlim.kg	Bilim Ilim
 BingtuanSatelliteTV.cn	Bingtuan Satellite TV
@@ -320,9 +327,9 @@ BNT2.bg	BNT 2
 Bober.ru	Bober
 BoingPlus.it	Boing Plus
 BoksTV.ru	Boks TV
-BoliviaPuntoTV.bo	Bolivia Punto TV
 BossBrothersTV.cd	Boss Brothers TV
 BoxKidsTV.br	Box Kids TV
+BPTV.us	BPTV
 BR6TV.nl	BR6 TV
 BR8TV.br	BR8 TV
 BragadoTV.ar	Bragado TV
@@ -353,25 +360,33 @@ BTLTV.ke	BTL TV
 BTLTV.nl	BTL TV
 BTMTV.ug	BTM TV
 BTV.id	BTV
-BTV.ug	BTV
 BTVPanama.pa	BTV Panama
 BuinSomosTodos.cl	Buin Somos Todos
+BungoTV.id	Bungo TV
 BursaTV.tr	Bursa TV
 BVN.nl	BVN
+BXArts.us	BX Arts
+BXCulture.us	BX Culture
+BXInform.us	BX Inform
+BXInspire.us	BX Inspire
+BXOmni.us	BX Omni
+CMalayalamTV.ca	C Malayalam TV
 C1.mn	C1
 CaboFrioTV.br	Cabo Frio TV
+CadenaA.bo	Cadena A
 CafeTradeTV.ir	Cafe Trade TV
 CajamarcaTV.pe	Cajamarca TV
-CaliforniaMediosTV.mx	California Medios TV
+CanThoTV3.vn	Can Tho TV 3
 Canal10.cr	Canal 10
 Canal10Cancun.mx	Canal 10 Cancun
 Canal10Cordoba.ar	Canal 10 Cordoba
-Canal10Durango.mx	Canal 10 Durango
+Canal100Chinique.gt	Canal 100 Chinique
 Canal11.gt	Canal 11
 Canal12.ni	Canal 12
 Canal13Bajio.mx	Canal 13 Bajio
 Canal13Campeche.mx	Canal 13 Campeche
 Canal13Chiapas.mx	Canal 13 Chiapas
+Canal13Chiquimula.gt	Canal 13 Chiquimula
 Canal13Guadalajara.mx	Canal 13 Guadalajara
 Canal13Jujuy.ar	Canal 13 Jujuy
 Canal13Michoacan.mx	Canal 13 Michoacan
@@ -387,18 +402,16 @@ Canal15Teleor.bo	Canal 15 Teleor
 Canal17RTVD.do	Canal 17 RTVD
 Canal2.cr	Canal 2
 Canal2000.es	Canal 2000
-Canal25Ayacucho.pe	Canal 25 Ayacucho
+Canal21TV.ar	Canal 21 TV
 Canal25TVBarbastro.es	Canal 25 TV Barbastro
 Canal27.gt	Canal 27
 Canal28.mx	Canal 28
 Canal3.bf	Canal 3
 Canal3KMKTV.cr	Canal 3 KMK TV
-Canal3Pinamar.ar	Canal 3 Pinamar
 Canal30Cintalapa.mx	Canal 30 Cintalapa
 Canal32STO.hn	Canal 32 STO
-Canal4ManchaCentro.es	Canal 4 Mancha Centro
-Canal4SanJuan.ar	Canal 4 San Juan
 Canal5.uy	Canal 5
+Canal5SantaFe.ar	Canal 5 Santa Fe
 Canal5TVChepes.ar	Canal 5 TV Chepes
 Canal51.hn	Canal 51
 Canal55TelemoriscoTV.co	Canal 55 Telemorisco TV
@@ -410,23 +423,19 @@ Canal6VientoRecio.ar	Canal 6 Viento Recio
 Canal63TVCatolicoCorinto.sv	Canal 63 TV Catolico Corinto
 Canal65.sv	Canal 65
 Canal7Boaco.ni	Canal 7 Boaco
-Canal70.do	Canal 70
-Canal79SantaClaradelMar.ar	Canal 79 Santa Clara del Mar
-Canal8CCProducciones.py	Canal 8 C&C Producciones
 Canal8SanJuan.ar	Canal 8 San Juan
-Canal8Sincelejo.co	Canal 8 Sincelejo
 Canal9.dk	Canal 9
 Canal9.ch	Canal 9
 Canal9Litoral.ar	Canal 9 Litoral
 Canal9RioCuarto.ar	Canal 9 Rio Cuarto
 CanalCaribe.cu	Canal Caribe
+CanalChilote.cl	Canal Chilote
 CanalCvision.ni	Canal Cvision
 CanaldoCriador.br	Canal do Criador
 CanaldoInter.br	Canal do Inter
 CanalDonana.es	Canal Donana
 CanalEducacao.br	Canal Educacao
 CanalGov.br	Canal Gov
-CanalGuapa.py	Canal Guapa
 CanalIglesiaLuzyVerdad.gt	Canal Iglesia Luz y Verdad
 CanalInfantil.us	Canal Infantil
 CanalInstitucional.co	Canal Institucional
@@ -441,11 +450,11 @@ CanalSaude.br	Canal Saude
 CanalTelesantiago.co	Canal Telesantiago
 CanalTRO.co	Canal TRO
 CanalTROPlus.co	Canal TRO +
-CanalTRV.sv	Canal TRV
 CanalVisof.gt	Canal Visof
 CanalZ.be	Canal Z
 CanalZoom.be	Canal Zoom
 CANALPlus360.pl	CANAL+ 360
+CanalPlusActionEurope.nl	Canal+ Action Europe
 CanalPlusDomo.pl	Canal+ Domo
 CanalPlusGolf.at	Canal+ Golf
 CanalPlusKuchnia.pl	Canal+ Kuchnia
@@ -461,6 +470,7 @@ CanaleDieci.it	Canale Dieci
 CancioneroTV.es	Cancionero TV
 CandelariaTV.gt	Candelaria TV
 Capital21.mx	Capital 21
+CapitalCityConnectionMontgomery.us	Capital City Connection Montgomery
 CapitalTVHD.np	Capital TV HD
 CapuchinTV.ke	Capuchin TV
 CaracolaTV.cl	Caracola TV
@@ -486,20 +496,20 @@ CCNET.in	CC NET
 CCTV16.cn	CCTV-16
 CCTV4K.cn	CCTV-4K
 CCV.in	CCV
+CCX1.us	CCX1
 CDNDeportes.do	CDN Deportes
 CDNN23.ni	CDNN 23
-CEACOMTV.bo	CEACOM TV
 CekmekoyTV.tr	Cekmekoy TV
 CelebesTV.id	Celebes TV
 CelestialMovies.hk	Celestial Movies
 CentralTV.mn	Central TV
 CETV1.cn	CETV-1
 CETV2.cn	CETV-2
+CGTV.us	CGTV
 ChabibaTV.sn	Chabiba TV
-ChampionTV.ci	Champion TV
-ChandelTV.tg	Chandel TV
 Channel11.mn	Channel 11
 Channel11.ua	Channel 11
+Channel18GAC.us	Channel 18 GAC
 Channel200.nz	Channel 200
 Channel4.ru	Channel 4
 Channel5.ru	Channel 5
@@ -534,9 +544,11 @@ ChuzhouScienceEducationChannel.cn	Chuzhou Science & Education Channel
 CineFamiliar.us	Cine Familiar
 CineHispano.us	Cine Hispano
 CinePremium.us	Cine Premium
+CinePlusClassic.fr	Cine+ Classic
 Cine34.it	Cine34
 Cinema.mn	Cinema
 Cinema.ru	Cinema
+CineMaraton.ro	CineMaraton
 Cinemax2CentralEurope.hu	Cinemax 2 Central Europe
 CinemaxCentralEurope.hu	Cinemax Central Europe
 CineramaTelevision.bo	Cinerama Television
@@ -565,36 +577,46 @@ CityEdenTeleNovella.ru	City Eden TeleNovella
 CityEdenTV.ru	City Eden TV
 CityofFairfieldChannel26.us	City of Fairfield Channel 26
 CityofLovelandTV.us	City of Loveland TV
+CityofMonroeGovernmentChannel.us	City of Monroe Government Channel
+CityTVWhittier.us	CityTV Whittier
 CiudadMagica.ar	Ciudad Magica
 ClanInternacional.es	Clan Internacional
 ClergyTV.ke	Clergy TV
 CloudflareTV.us	Cloudflare TV
 cLoveworldTV.ng	cLoveworld TV
+CLTV36.ph	CLTV 36
 ClublandTV.uk	Clubland TV
+CMAC1.us	CMAC 1
+CMAC2.us	CMAC 2
+CMAC3.us	CMAC 3
 CMTvKenya.ke	CMTv Kenya
 CNA.dz	CNA
+CNBCIndonesia.id	CNBC Indonesia
 CNCMedellin.co	CNC Medellin
 CNCValledupar.co	CNC Valledupar
 CNDFilmDiscoveryChannel.cn	CND Film Discovery Channel
 CNDFilmMiddleSchoolChannel.cn	CND Film Middle School Channel
 CNMNoticias.ar	CNM Noticias
 CNMTV.sn	CNM TV
-CNN.us	CNN
 CNNBrasil.br	CNN Brasil
+CNNIndonesia.id	CNN Indonesia
 CNNj.jp	CNNj
 ColdCaseFiles.us	Cold Case Files
 CollierTV.us	Collier TV
 Combate.br	Combate
+ComediePlus.fr	Comedie+
 Community12TV.us	Community 12TV
+CommunityTVChannel189.us	CommunityTV Channel 189
+ConcordTV.us	Concord TV
 CongoPlanetTelevision.cd	Congo Planet Television
 ContraCostaTV.us	Contra Costa TV
 CoolTV.hu	Cool TV
 CoolTV.mk	Cool TV
 Coral39.do	Coral 39
 CorazonTV.pa	Corazon TV
-CorrientesTV.ar	Corrientes TV
 CortsValencianes.es	Corts Valencianes
 Cosmovision.co	Cosmovision
+COStv.us	COStv
 CottageLife.ca	Cottage Life
 Couleur3.ch	Couleur 3
 CP24.ca	CP24
@@ -652,13 +674,20 @@ DensLifeStyle.id	Dens Life & Style
 DensPlay.id	Dens Play
 DensShowBiz.id	Dens ShowBiz
 DeporTV.ar	DeporTV
-DespiertaTV.mx	Despierta TV
+DetroitChannel10.us	Detroit Channel 10
+DetroitChannel21.us	Detroit Channel 21
+DetroitChannel22.us	Detroit Channel 22
+DetroitChannel68.us	Detroit Channel 68
 DetvoraPlus.ru	Detvora+
+DHA.tr	DHA
 DhammaTV.id	Dhamma TV
 DharsanTV.in	Dharsan TV
-DhohoTV.id	Dhoho TV
-DITV80.it	DI.TV 80
 DiasporaTV.pe	Diaspora TV
+DiemaSport.bg	Diema Sport
+DienBienTV.vn	Dien Bien TV
+DigiAnimalWorld.ro	Digi Animal World
+DigiLife.ro	Digi Life
+DigiWorld.ro	Digi World
 DigitalChannel.bj	Digital Channel
 DigitalCongoTV.cd	Digital Congo TV
 DiosTvTalanga.hn	Dios Tv Talanga
@@ -666,6 +695,7 @@ DiscoPoloMusic.pl	Disco Polo Music
 DiscoveryAsiaTaiwan.tw	Discovery Asia Taiwan
 DiscoveryChannel.dk	Discovery Channel
 DiscoveryChannel.pl	Discovery Channel
+DisneyChannel.fr	Disney Channel
 DisneyChannel.jp	Disney Channel
 DisneyChannel.pt	Disney Channel
 DisneyJr.fr	Disney Jr.
@@ -673,7 +703,6 @@ DisneyJr.tr	Disney Jr.
 DisneyJunior.us	Disney Junior
 DisneyTV.de	Disney TV
 DisneyXD.us	Disney XD
-DiyaTV.us	Diya TV
 DMSat.rs	DM Sat
 DMAX.de	DMAX
 DobleCTelevision.pe	Doble C Television
@@ -698,8 +727,6 @@ DR1.dk	DR1
 DR2.dk	DR2
 DragonTVInternational.cn	Dragon TV International
 DramaChannel.th	Drama Channel
-DreamChannel.cm	Dream Channel
-DreamTV.ug	Dream TV
 DreamTV.mn	DreamTV
 DreamWorksChannelAsia.us	DreamWorks Channel Asia
 DreamWorksChannelLatinAmerica.us	DreamWorks Channel Latin America
@@ -709,7 +736,6 @@ DSports2.us	DSports 2
 DSTV.hu	DSTV
 DTV.hu	DTV
 DTV8.gy	DTV-8
-dTVi.id	dTVi
 DubaiTVInternational.ae	Dubai TV International
 DuendeTv.ec	Duende Tv
 DunamisTV.ng	Dunamis TV
@@ -755,19 +781,15 @@ ElimTV.sv	Elim TV
 ElTR.kg	ElTR
 ElwataniaTV.dz	Elwatania TV
 EmanChannel.uk	Eman Channel
-EmanTv.iq	EmanTv
 Encuentro.ar	Encuentro
 EnglishClass.ru	English Class
 EnlaceJuvenil.cr	Enlace Juvenil
-Enntivision.do	Enntivision
 EntellaTV.it	Entella TV
-EntunoTV.do	Entuno TV
 EPlanetTV.ir	EPlanet TV
 ERTCosmosCyprus.cy	ERT Cosmos Cyprus
 ERTKids.gr	ERT Kids
 Ertis.kz	Ertis
 ErzurumWebTV.tr	Erzurum Web TV
-Esaie45Tele.cg	Esaie 45 Tele
 EscambiaCountyTV.us	Escambia County TV
 EskaRockTV.pl	Eska Rock TV
 EskaTV.pl	Eska TV
@@ -779,9 +801,11 @@ ESPN6LatinAmerica.us	ESPN 6 Latin America
 ESPN7LatinAmerica.us	ESPN 7 Latin America
 ESPNDeportes.us	ESPN Deportes
 ESPNPremium.ar	ESPN Premium
+EspoirTV.cd	Espoir TV
 EsteCanalTV.es	Este Canal TV
 ETNow.in	ET Now
 ETNowSwadesh.in	ET Now Swadesh
+EtnaEspressoChannel.it	Etna Espresso Channel
 ETV.mn	ETV
 etv.es	etv
 ETV.th	ETV
@@ -789,7 +813,6 @@ ETVManisa.tr	ETV Manisa
 eTvMarche.it	eTv Marche
 eTvRete7.it	eTv Rete 7
 Eureka.co	Eureka
-Eurochannel.uk	Eurochannel
 Eurocom.bg	Eurocom
 EuronewsGeorgia.ge	Euronews Georgia
 EuropaEuropa.ar	Europa Europa
@@ -799,9 +822,10 @@ Eurosport.fr	Eurosport
 Eurosport.no	Eurosport
 Eurosport1Polska.pl	Eurosport 1 Polska
 Eurosport2Polska.pl	Eurosport 2 Polska
+Eurosport3Polska.pl	Eurosport 3 Polska
+Eurosport4Polska.pl	Eurosport 4 Polska
 Evtele.cg	Ev-tele
 EvasionTV.gn	Evasion TV
-Eveo.fi	Eveo
 EvolucionTV.pe	Evolucion TV
 Evrokino.ru	Evrokino
 EXCTV.ve	EXC TV
@@ -813,16 +837,18 @@ ExpressEntertainment.pk	Express Entertainment
 ExtremeSportsChannel.ru	Extreme Sports Channel
 F1Channel.ie	F1 Channel
 F10HD.bo	F10 HD
+FajarTV.id	Fajar TV
 FajerTV1.ps	Fajer TV 1
 Famatv.pt	Famatv
 FAN.ru	FAN
 FanoTV.it	Fano TV
 FarajaTelevision.ug	Faraja Television
-FarmodaTV.iq	FarmodaTV
-FarraPlay.py	Farra Play
+FarosTV2.gr	Faros TV2
 FashionLifeStyle.ru	Fashion&LifeStyle
 FashionTV.in	FashionTV
 FashionTVEurope.fr	FashionTV Europe
+FCPublicMedia.us	FC Public Media
+FCTV.us	FCTV
 FeViviente.gt	Fe Viviente
 FeelGoodTV.nl	Feel Good TV
 FemeninaTV.do	Femenina TV
@@ -831,6 +857,7 @@ FeniksplusKino.ru	Feniks plus Kino
 FGTV.us	FGTV
 FightNetwork.ca	Fight Network
 FilmArts.ar	Film & Arts
+FilmMania.hu	Film Mania
 Filmax.pk	Filmax
 Filmazia.pk	Filmazia
 FILMBOXPlusAction.pl	FILMBOX+ Action
@@ -844,6 +871,7 @@ FolkTV.mk	Folk TV
 FolkloreTV.pe	Folklore TV
 FolxSlovenija.si	Folx Slovenija
 ForaTedioTV.br	Fora Tedio TV
+FORTTV.ug	FORT TV
 FortunaTV.tr	Fortuna TV
 FoursquareTV.ng	Foursquare TV
 Fox.pl	Fox
@@ -873,7 +901,6 @@ FX.tr	FX
 FX.us	FX
 FX1.ir	FX 1
 FXX.us	FXX
-FYI.us	FYI
 G10TV.us	G10TV
 GalacticaTV.pe	Galactica TV
 GalaxyPremium.id	Galaxy Premium
@@ -927,13 +954,10 @@ GloboTV.hu	Globo TV
 Gloob.br	Gloob
 GloobWeb.br	Gloob Web
 GM7Digital.ec	GM7 Digital
-GMDTV.gn	GMD TV
 GMM25.th	GMM 25
 GMTV.us	GMTV
 GNFTV.za	GNF TV
 GNT.br	GNT
-GOTV.py	GO TV
-GOTVCanale163.it	GO-TV Canale 163
 GodStandsKidsClubTV.pk	God Stands Kids Club TV
 GodStandsTV.pk	God Stands TV
 GoldTV.it	Gold TV
@@ -947,25 +971,22 @@ Goldmines2.in	Goldmines 2
 GoldminesBollywood.in	Goldmines Bollywood
 GolfChannel.us	Golf Channel
 GolyaTV.hu	Golya TV
-Good2.tw	Good 2
 GoodIdeaTV.th	Good Idea TV
 GoodTV.kr	Good TV
-GoodTV.tw	Good TV
 Gorodskoytelekanal.ru	Gorodskoy telekanal
 GoTraveler.us	GoTraveler
 GranTV.hu	Gran TV
-GrandeTV.ve	Grande TV
 GreatCommissionTV.ke	Great Commission TV
 GreenTV.bd	Green TV
 Gribuvisuzinat.lv	Gribu visu zinat
 GSGTV.sv	GSG TV
 GTNTV.ke	GTN TV
+GTV.gh	GTV
 GTV.gt	GTV
 GTV.id	GTV
 GTV.mn	GTV
 GuangdongSatelliteTV.cn	Guangdong Satellite TV
 GuangxiVarietyTravelChannel.cn	Guangxi Variety & Travel Channel
-GuayapeTV.hn	Guayape TV
 GugbangTV.kr	Gugbang TV
 GuguddeTV.ug	Gugudde TV
 GuideLoveTV.ci	Guide Love TV
@@ -976,8 +997,6 @@ GuneydoguTV.tr	Guneydogu TV
 GZT.tr	GZT
 HaTinhTV.vn	Ha Tinh TV
 HakkaTV.tw	Hakka TV
-HalaLondon.uk	Hala London
-HalabTodayTV.sy	Halab Today TV
 HalomTV.hu	Halom TV
 HamaikaTelebista.es	Hamaika Telebista
 Hamburg1.de	Hamburg 1
@@ -992,17 +1011,18 @@ HBOCentralEurope.hu	HBO Central Europe
 HBOHits.us	HBO Hits
 HBOMundiLatinAmerica.us	HBO Mundi Latin America
 HBOPlusLatinAmerica.us	HBO+ Latin America
+HBTV.us	HBTV
 HC2TV.bj	HC2 TV
+HCTVEducationalAccessChannel.us	HCTV Educational Access Channel
+HCTVGovernmentChannel.us	HCTV Government Channel
+HCTVPublicAccessChannel.us	HCTV Public Access Channel
 HeavenBoundTV.ke	Heaven Bound TV
-HechosEcuador.ec	Hechos Ecuador
 HegyvidekTV.hu	Hegyvidek TV
 HeilongjiangTV.cn	Heilongjiang TV
-Hero.fi	Hero
 HersonPlyus.ua	Herson Plyus
 HetiTV.hu	Heti TV
 HewadTV.af	Hewad TV
 HezhengTV.cn	Hezheng TV
-HGPTV.gy	HGPTV
 HGTV.us	HGTV
 HGTVAsia.us	HGTV Asia
 HighChannelTV.cn	High Channel TV
@@ -1013,21 +1033,25 @@ HispanTV.ir	Hispan TV
 History.br	History
 History.pl	History
 History.si	History
-History.us	History
 HistoryUkraine.ua	History Ukraine
 History2Ukraine.ua	History2 Ukraine
 HitradioO3.at	Hitradio O3
 Hits360TV.do	Hits 360 TV
 HKTV.us	HKTV
+HLAJDTV.kr	HLAJ-DTV
 HLAQDTV.kr	HLAQ-DTV
 HLCTV.ke	HLC TV
+HLCGDTV.kr	HLCG-DTV
 HLCNDTV.kr	HLCN-DTV
 HLCXDTV.kr	HLCX-DTV
 HLDEDTV.kr	HLDE-DTV
 HLDGDTV.kr	HLDG-DTV
+HLDQDTV.kr	HLDQ-DTV
+HlektraTV.gr	Hlektra TV
 HLKUDTV.kr	HLKU-DTV
 HLNLive.be	HLN Live
 HLQSDTV.kr	HLQS-DTV
+HluttawSD.mm	Hluttaw S & D
 HMTV.ng	HMTV
 HNN24x7.in	HNN 24x7
 HodHodFarsiTV.ir	HodHod Farsi TV
@@ -1043,13 +1067,7 @@ Hope4LifeTV.us	Hope4Life TV
 HOYInfotainment.hk	HOY Infotainment
 HOYTV.hk	HOY TV
 HRT4.hr	HRT 4
-HSTV.in	HSTV
 HTRTV.nl	HTR TV
-HTVSports.vn	HTV Sports
-HTV7.vn	HTV7
-HTVCFamily.vn	HTVC Family
-HTVCMovies.vn	HTVC Movies
-HTVCWomen.vn	HTVC Women
 HumNews.pk	Hum News
 HumaBetangTV.id	Huma Betang TV
 HunanNewsChannel.cn	Hunan News Channel
@@ -1060,13 +1078,13 @@ HungYenTV.vn	Hung Yen TV
 HypeVisualRadio.nl	Hype Visual Radio
 IUAtv.ua	I-UA.tv
 IasiTVLife.ro	IasiTV Life
+IBMSoulTV.gn	IBM Soul TV
 ICCplus.us	ICC plus
 IcelTV.tr	Icel TV
 IciRDI.ca	Ici RDI
 ICTV.ke	ICTV
 IdeaalTV.nl	Ideaal TV
 IgniteTelevision.gy	Ignite Television
-ILCECanal15SummaSaberes.mx	ILCE Canal 15 Summa Saberes
 IllusionPlus.ru	Illusion+
 IlmvaTabiat.tj	Ilm va Tabiat
 ILTV.fr	ILTV
@@ -1074,7 +1092,6 @@ ImaiTV.lk	Imai TV
 ImanTV.us	Iman TV
 ImpactNetwork.us	Impact Network
 ImpactTV.bf	Impact TV
-ImperialTV.bo	Imperial TV
 India.ru	India
 IndigenousTelevision.np	Indigenous Television
 IndigenousTV.tw	Indigenous TV
@@ -1088,7 +1105,6 @@ InteractivoTelevision.bo	Interactivo Television
 IntiTV.ec	Inti TV
 InvestigationDiscovery.fr	Investigation Discovery
 InvestigationDiscovery.se	Investigation Discovery
-InvestigationDiscovery.us	Investigation Discovery
 IonTV.uk	Ion TV
 IqraBangla.uk	Iqra Bangla
 IqraTV.uk	Iqra TV
@@ -1117,7 +1133,6 @@ JCMTV.ke	JCM TV
 JeddahRadio.sa	Jeddah Radio
 JehovaNissi.gt	Jehova Nissi
 JehovaTV.hn	Jehova TV
-JFVTV.sv	JFV TV
 JiangsuCityChannel.cn	Jiangsu City Channel
 JiangsuEducationalChannel.cn	Jiangsu Educational Channel
 JiangsuMovieChannel.cn	Jiangsu Movie Channel
@@ -1135,14 +1150,13 @@ JilinCityChannel.cn	Jilin City Channel
 JilinLifestyleChannel.cn	Jilin Lifestyle Channel
 JilinMovieChannel.cn	Jilin Movie Channel
 JilinRuralChannel.cn	Jilin Rural Channel
-JimaniTV.do	Jimani TV
-JimJamEurope.uk	JimJam Europe
 JiuquanTVNewsComprehensiveChannel.cn	Jiuquan TV News Comprehensive Channel
 JKN18.th	JKN 18
 JN19.pe	JN 19
 JNETV.pe	JNE TV
 JoeFM.be	Joe FM
 JogjaIstimewaTV.id	Jogja Istimewa TV
+JogjaTV.id	Jogja TV
 JovemPanNews.br	Jovem Pan News
 JuiceTV.nz	Juice TV
 JuntosTV.cl	Juntos TV
@@ -1153,8 +1167,8 @@ JusPunjabi.us	Jus Punjabi
 JusticiaTV.pe	Justicia TV
 KShopping.kr	K Shopping
 KTV.at	K-TV
-K100.is	K100
 K19.at	K19
+KabbalahforthePeopleIsrael.il	Kabbalah for the People Israel
 kabeleinsDoku.de	kabel eins Doku
 KairaliArabia.in	Kairali Arabia
 KalemehTV.uk	Kalemeh TV
@@ -1198,6 +1212,7 @@ KidOO.us	KidOO
 KidsTV.id	Kids TV
 KidsZone.pk	Kids Zone
 KidZoneMax.ee	KidZone Max
+KIIOLD104.us	KIIO-LD 10.4
 Kin24.cd	Kin24
 Kineko.ru	Kineko
 KingsviewTV.ng	Kingsview TV
@@ -1217,6 +1232,8 @@ KKRtv.dk	KKRtv
 Klasik.hr	Klasik
 KNMusicTV.az	KN Music TV
 Knal4Quiche.gt	Knal 4 Quiche
+KOCTChannel18.us	KOCT Channel 18
+KOCTChannel19.us	KOCT Channel 19
 KohenoorNews.pk	Kohenoor News
 Kokshe.kz	Kokshe
 KolalnasTV.ps	Kolalnas TV
@@ -1224,11 +1241,12 @@ Komedia.ru	Komedia
 KomlosTV.hu	Komlos TV
 KompasTV.id	Kompas TV
 KomsanTV.kh	Komsan TV
-KoraTV.pe	Kora TV
+KongressTV.ru	Kongress TV
 KSTVUganda.ug	KSTV Uganda
 KTO.fr	KTO
 Ktoestkto.ru	Kto est kto
 KTV.id	KTV
+KTV.ug	KTV
 Kunskapskanalen.se	Kunskapskanalen
 KVNTV.ru	KVN TV
 L1.pe	L1
@@ -1236,13 +1254,12 @@ La981TV.hn	La 98.1 TV
 LaCaletaTV.do	La Caleta TV
 LACityView35.us	LA CityView 35
 LaQueBuenaAtlanta.us	La Que Buena Atlanta
-LaReinaTV.do	La Reina TV
 LaRosadeGuadalupe.us	La Rosa de Guadalupe
 LaSeptima.es	La Septima
 LaSultanadelEsteTV.do	La Sultana del Este TV
 LaTeleTuya.ve	La Tele Tuya
-LaVozdeMaria.do	La Voz de Maria
 LaVozdelTropico.do	La Voz del Tropico
+LA36.us	LA36
 LA7d.it	LA7d
 labor14.de	labor14
 LaboralTV.br	Laboral TV
@@ -1251,11 +1268,11 @@ LahoreRang.pk	Lahore Rang
 LakeFrontTV.us	LakeFront TV
 LakewoodChannel8.us	Lakewood Channel 8
 LancelotTVLanzarote.es	Lancelot TV Lanzarote
+LangSonTV.vn	Lang Son TV
 LaoSVTV.vn	Lao SV TV
 LapkiLive.ru	Lapki Live
 LarivisionTV.do	Larivision TV
 LasEstrellas.mx	Las Estrellas
-LatestTV.uk	Latest TV
 LatinaPodcast.pe	Latina Podcast
 LaXitosaPanama.pa	LaXitosa Panama
 LazioStyleChannel.it	Lazio Style Channel
@@ -1264,7 +1281,6 @@ LBFDRTV.cd	LBFD RTV
 LCN.ca	LCN
 LDPRTV.ru	LDPR TV
 LeMondeen24h.cd	Le Monde en 24h
-LeNouveauManagerTV.bj	Le Nouveau Manager TV
 Legendarnyy24.ru	Legendarnyy 24
 LegislativeAssemblyofBritishColumbia.ca	Legislative Assembly of British Columbia
 LegislativeAssemblyofBritishColumbiaCommitteeA.ca	Legislative Assembly of British Columbia Committee A
@@ -1301,10 +1317,8 @@ LMTVFrench.ci	LM TV French
 LN247.ng	LN247
 LOETV.nl	LOE TV
 LogosTV.es	Logos TV
-LogosTVKids.es	Logos TV Kids
 LokaleOmroepZeewolde.nl	Lokale Omroep Zeewolde
 LolweTV.ke	Lolwe TV
-LookThoongTV.la	Look Thoong TV
 LostCartoonTreasures.us	Lost Cartoon Treasures
 LotPlusTV.pe	LotPlus TV
 LoveTV.mk	Love TV
@@ -1319,6 +1333,7 @@ LuxeTV.lu	Luxe TV
 LuyaaTV.ke	Luyaa TV
 LuzDivinaTV.do	Luz Divina TV
 MEntertainmentChannel.mm	M Entertainment Channel
+MNaduTV.in	M Nadu TV
 MNetHD.mk	M-Net HD
 MNetInfo.mk	M-Net Info
 MNetKids.mk	M-Net Kids
@@ -1332,10 +1347,11 @@ MaestratTV.es	Maestrat TV
 MagentaMusik360.de	MagentaMusik 360
 MagicaTv.ec	Magica Tv
 MagnaChannel.id	Magna Channel
+Makan33.il	Makan 33
+MakinaTV.do	Makina TV
 MalchinTV.mn	Malchin TV
 MaldivesTV.mv	Maldives TV
 Mama.ru	Mama
-ManasTV.kg	Manas TV
 Mango.pl	Mango
 Mangorn.th	Mangorn
 Mangystay.kz	Mangystay
@@ -1377,20 +1393,17 @@ MCMTop.ru	MCM Top
 MCNTelevision.gt	MCN Television
 MDTV.id	MDTV
 ME24Tamil.in	ME24 Tamil
-MediaTV.pe	Media TV
+MediaVisionLiveTV.in	Media Vision Live TV
+MediavisionTV.in	Mediavision TV
 MediterraniaTV.it	MediterraniaTV
-MedjugorjeItaliaTV.it	Medjugorje Italia TV
 MeerTV.nl	Meer TV
 Mega.ua	Mega
-MegaVisionTV.do	MegaVision TV
 MehranTV.pk	Mehran TV
 MeiAhMovieChannel.hk	Mei Ah Movie Channel
-MeiAlaiTV.in	Mei Alai TV
-MelodyFM.jo	Melody FM
+MeieTVMali.ml	Meie TV Mali
 MerejaTV.et	Mereja TV
 MeridianoTV.ve	Meridiano TV
 Metro1News.pk	Metro1 News
-MetropolitanadelCuzco.pe	Metropolitana del Cuzco
 meWATCHLIVE1.sg	meWATCH LIVE 1
 Mezzo.fr	Mezzo
 MezzoLive.fr	Mezzo Live
@@ -1407,7 +1420,6 @@ MiniDisco.ru	Mini Disco
 MirSeriala.ru	Mir Seriala
 MireasaExtra.ro	Mireasa Extra
 Mirovoekino.kz	Mirovoe kino
-MISATV.ro	MISA TV
 MissionTV.us	Mission TV
 MistoPlus.ua	Misto+
 MiTV.py	MiTV
@@ -1427,9 +1439,11 @@ MojoTV.in	Mojo TV
 MonagasVision.ve	Monagas Vision
 MonaraTV.lk	Monara TV
 MongolianNewsChannel.mn	Mongolian News Channel
+MonroeCommunityMediaEducationChannel.us	Monroe Community Media Education Channel
+MonroeCommunityMediaPublicAccessChannel.us	Monroe Community Media Public Access Channel
 MonteCarloDigitalTelevision.fr	Monte Carlo Digital Television
+MontgomeryChannel.us	Montgomery Channel
 MontonesTV.do	Montones TV
-MoraNetTV.hu	Mora-Net TV
 MorazanTV.sv	Morazan TV
 MoreGraceTV.ng	More Grace TV
 MoselleTV.fr	Moselle TV
@@ -1442,6 +1456,7 @@ MovistarPlus.pe	Movistar Plus
 MoyaPlaneta.ru	Moya Planeta
 MRT2.mk	MRT 2
 MRTSobraniskikanal.mk	MRT Sobraniski kanal
+MRTVNews.mm	MRTV News
 MSNOW.us	MS NOW
 MSJTV.kh	MSJ TV
 MSTV.us	MSTV
@@ -1451,10 +1466,10 @@ MTRK.kz	MTRK
 MTurkTV.tr	MTurk TV
 MTV.it	MTV
 MTV.jp	MTV
+MTV.nl	MTV
 MTV.pl	MTV
 MTVChontales.ni	MTV Chontales
 MTVGlobal.uk	MTV Global
-MTVGuyana.gy	MTV Guyana
 MTVUutiset.fi	MTV Uutiset
 Mult.ru	Mult
 Multimuzyka.ru	Mult i muzyka
@@ -1482,7 +1497,6 @@ MuzykaPervogo.ru	Muzyka Pervogo
 MuzzOne.kz	MuzzOne
 MVSTV.mx	MVS TV
 MwangazaTV.ke	Mwangaza TV
-MWD.mm	MWD
 MyCinema.id	My Cinema
 MyFamily.id	My Family
 MyKidz.id	My Kidz
@@ -1494,6 +1508,7 @@ NaajiyaTV.id	Naajiya TV
 NabaaTV.lb	Nabaa TV
 NablusTV.ps	Nablus TV
 NacionalTvPeru.pe	Nacional Tv Peru
+NammaBangalore.in	Namma Bangalore
 NanchangNewsGeneralistChannel.cn	Nanchang News & Generalist Channel
 NandePortetepeTV.py	Nande Portetepe TV
 Nanduti.py	Nanduti
@@ -1504,7 +1519,6 @@ NationalGeographic.fi	National Geographic
 NationalGeographic.nl	National Geographic
 NationalGeographic.pl	National Geographic
 NationalGeographic.ru	National Geographic
-NationalGeographic.us	National Geographic
 NationalGeographicWild.pl	National Geographic Wild
 NationalGeographicWild.ru	National Geographic Wild
 NationalGeographicWild.tr	National Geographic Wild
@@ -1522,6 +1536,7 @@ NeoNews.pk	Neo News
 NeoTV.pe	Neo TV
 NesihaTV.et	Nesiha TV
 NET.mt	NET
+NETTV.ar	NET TV
 NetalkoleTV.ht	Netalkole TV
 NewVisionTV.ng	New Vision TV
 NewFlix.ir	NewFlix
@@ -1543,29 +1558,27 @@ Newsy.us	Newsy
 NextTV.kg	Next TV
 NexusTV.bd	Nexus TV
 NiceTVKenya.ke	Nice TV Kenya
-NickJrClub.au	Nick Jr Club
 NickJr.hr	Nick Jr.
 NickJr.de	Nick Jr.
-NickJr.it	Nick Jr.
 NickJr.pl	Nick Jr.
-NickJr.us	Nick Jr.
 NickSchweiz.ch	Nick Schweiz
 Nickelodeon.au	Nickelodeon
 Nickelodeon.hr	Nickelodeon
 Nickelodeon.it	Nickelodeon
+Nickelodeon.nl	Nickelodeon
 Nickelodeon.pl	Nickelodeon
 Nickelodeon.pt	Nickelodeon
 Nickelodeon.us	Nickelodeon
 NickelodeonAsia.sg	Nickelodeon Asia
 NickOnline.br	NickOnline
 NickOnlineBobEsponja.br	NickOnline Bob Esponja
-NickToons.au	NickToons
 Nicktoons.de	Nicktoons
 Nicktoons.pl	Nicktoons
-NickToons90s.au	NickToons 90s
 NicktoonsAdria.hr	Nicktoons Adria
+NidaeAlIslamRadio.sa	Nidae AlIslam Radio
 NingxiaSatelliteChannel.cn	Ningxia Satellite Channel
 NjataTV.ke	Njata TV
+NogoumFMTV.eg	NogoumFMTV
 NonStopBharat.in	Non Stop Bharat
 NorteTV.ar	Norte TV
 NortenaTv.ve	Nortena Tv
@@ -1578,7 +1591,9 @@ NourMariam.lb	Nour Mariam
 NovaTV.hr	Nova TV
 NovaTVBrasov.ro	Nova TV Brasov
 NovelaChannel.ci	Novela Channel
+Novelisima.us	Novelisima
 NovynyLive.ua	Novyny.Live
+NOW.tr	NOW
 NowaTV.pl	Nowa TV
 NPCRadioeTV.pt	NPC Radio e TV
 NPO1.nl	NPO 1
@@ -1600,11 +1615,15 @@ NTV.mn	NTV
 NuestraImagenTV.gt	Nuestra Imagen TV
 NuevaVision14.do	Nueva Vision 14
 NuevoTiempo.br	Nuevo Tiempo
+NWEconomie.tg	NW Economie
+NWInfo.tg	NW Info
+NWInfo2.tg	NW Info 2
+NWMagazine.tg	NW Magazine
 NYXT.us	NYXT
 O.ru	O!
 o2tv.ru	o2tv
 OasisTelevision.ve	Oasis Television
-OasisTV.py	Oasis TV
+ObshchestvennoeNezavisimoeTelevidenie.ua	Obshchestvennoe Nezavisimoe Televidenie
 OFTVOffenbach.de	OF-TV Offenbach
 OgunStateTV.ng	Ogun State TV
 OireachtasTV.ie	Oireachtas TV
@@ -1614,7 +1633,6 @@ OireachtasTVCommitteeRoom3.ie	Oireachtas TV Committee Room 3
 OireachtasTVCommitteeRoom4.ie	Oireachtas TV Committee Room 4
 OireachtasTVDailEireann.ie	Oireachtas TV Dail Eireann
 OireachtasTVSeanadEireann.ie	Oireachtas TV Seanad Eireann
-OizmendiTelebista.es	Oizmendi Telebista
 OKKaiserslautern.de	OK Kaiserslautern
 OKKassel.de	OK Kassel
 OKRheinMain.de	OK Rhein-Main
@@ -1625,7 +1643,6 @@ OK4.de	OK4
 OK54.de	OK54
 OkkoFutbol.ru	Okko Futbol
 OlympicChannel.es	Olympic Channel
-OMTV.in	OM TV
 OmroepCentraalTV.nl	Omroep Centraal TV
 OmroepHulst.nl	Omroep Hulst
 OmroepMeierijstad.nl	Omroep Meierijstad
@@ -1633,6 +1650,7 @@ OmroepOnsWestBrabant.nl	Omroep Ons West Brabant
 ONNewsHD.pk	ON News HD
 On4TV.tr	On4 TV
 OndaTV.do	Onda TV
+OndaValenciaTV.es	Onda Valencia TV
 OndambientalTV.co	Ondambiental TV
 One31.th	One 31
 OneAdria.de	One Adria
@@ -1644,6 +1662,7 @@ OnlineTVNusantara.id	Online TV Nusantara
 OnlyBharat.in	Only Bharat
 Ontustik.kz	Ontustik
 ONTV.mn	ONTV
+OnzaTV.ve	Onza TV
 Opinionsur.cl	Opinionsur
 ORFKids.at	ORF Kids
 OrszaggyulesOGYplenaris.hu	Orszaggyules: OGY plenaris
@@ -1670,7 +1689,6 @@ PalenqueTV.bo	Palenque TV
 PanafricanMediaTV.cm	Panafrican Media TV
 PancTV.ar	Panc TV
 PancheTelevision.co	Panche Television
-PannonTV.rs	Pannon TV
 PanoramaTV.al	Panorama TV
 ParadiseTV.it	Paradise TV
 ParamountNetwork.nl	Paramount Network
@@ -1685,7 +1703,6 @@ PAT.bo	PAT
 Patriot.ru	Patriot
 PaxTV.hu	Pax TV
 PenedesTelevisio.es	Penedes Televisio
-PeraviaVision.do	Peravia Vision
 PershiyXTVMedia.ua	Pershiy XTV Media
 PersianaLatino.fr	Persiana Latino
 PersianaReality.fr	Persiana Reality
@@ -1703,13 +1720,13 @@ Pingviins.lv	Pingviins
 PingxiangTVNewsChannel.cn	Pingxiang TV News Channel
 PKSports.pk	PK Sports
 PlanetFun.uk	Planet Fun
-PlanetePlusCanada.ca	Planete+ Canada
 PlayEntertainment.pk	Play Entertainment
 PlayTV.br	Play TV
 PlenitudTV.gt	Plenitud TV
 PlusTV.ec	Plus TV
 PlusTV.pa	Plus TV
 PlusTVAfrica.ng	Plus TV Africa
+PlutoTVComediasRomanticas.de	Pluto TV Comedias Romanticas
 PoderdeDiosTV.bo	Poder de Dios TV
 Poehali.ru	Poehali!
 PoliceTV.th	Police TV
@@ -1740,16 +1757,19 @@ PopuTV.py	Popu TV
 PortuguesaTelevision.ve	Portuguesa Television
 PowerHitRadio.lt	Power Hit Radio
 PowerTV.pl	Power TV
+PowranMedia.in	Powran Media
 PrathamNews.in	Pratham News
 PrattelTV.pe	Prattel TV
 PravdaTUT.ua	PravdaTUT
 PravdaTUTLviv.ua	PravdaTUT Lviv
 PresenciaTelevision.gt	Presencia Television
 PressTV.ir	Press TV
+PrimaComedy.ro	Prima Comedy
 PrimaPPV3.ro	Prima PPV 3
 PrimaTV.ro	Prima TV
 PrimAntennaTV.it	PrimAntenna TV
 PrimeCanadaTV.ca	Prime Canada TV
+ProCinema.ro	Pro Cinema
 ProLyubov.ru	Pro Lyubov
 PROTVChisinau.md	PRO TV Chisinau
 PROTVInternational.ro	PRO TV International
@@ -1772,7 +1792,7 @@ PTVNews.pk	PTV News
 PTVSevilla.es	PTV Sevilla
 PTVSports.pk	PTV Sports
 PublicNews.pk	Public News
-PuntaCanaTV.do	Punta Cana TV
+PujaTVAceh.id	Puja TV Aceh
 PuntlandTV.so	Puntland TV
 PuraPalabra.pr	Pura Palabra
 PVTV.hu	PVTV
@@ -1798,23 +1818,17 @@ QuinceUCR.cr	Quince UCR
 QuranTV.pk	Quran TV
 Qyzyljar.kz	Qyzyljar
 Qyzylorda.kz	Qyzylorda
-RATelevision.bo	RA Television
 RadarLampungTV.id	Radar Lampung TV
 Radio21TV.de	Radio 21 TV
-RadioAncoaTV.cl	Radio Ancoa TV
 RadioBremenFernsehen.de	Radio Bremen Fernsehen
 RadioChalaca.pe	Radio Chalaca
-RadioChiloe.cl	Radio Chiloe
 RadioContact.be	Radio Contact
 RadioIglesias.it	Radio Iglesias
 RadioIglesiasSardegna.it	Radio Iglesias Sardegna
 RadioLaKalle969FMBogota.co	Radio La Kalle 96.9 FM Bogota
 RadioMariaTV.ar	Radio Maria TV
 RadioMonteCarloTV.it	Radio Monte Carlo TV
-RadioNuble.cl	Radio Nuble
 RadioRAM.pl	Radio RAM
-RadioRocafuerteTV.ec	Radio Rocafuerte TV
-RadioRomaniaAntenaSatelor.ro	Radio Romania Antena Satelor
 RadioRomaniaOlteniaCraiova.ro	Radio Romania Oltenia-Craiova
 RadioRomaniaResita.ro	Radio Romania Resita
 RadioSanBorjaTV.pe	Radio San Borja TV
@@ -1822,14 +1836,12 @@ RadioShanson.ru	Radio Shanson
 RadioStaddenHaag.nl	Radio Stad den Haag
 RadioSublimeGraciaTV.ar	Radio Sublime Gracia TV
 RadioTeleAmenFM.ht	Radio Tele Amen FM
-RadioTeleGinen.ht	Radio Tele Ginen
 RadioTeleKajou.us	Radio Tele Kajou
 RadioTelePlanetCompas.ht	Radio Tele Planet Compas
 RadioTelePuissance.us	Radio Tele Puissance
 RadioTeleWisdom.us	Radio Tele Wisdom
 RadioTelevisionShilo.ht	Radio Television Shilo
 RadioTurrialbaTVSports.cr	Radio Turrialba TV Sports
-RadioTVMega.bo	Radio TV Mega
 RadioTVSerieA.it	Radio TV Serie A
 RadioViaLibre.cl	Radio Via Libre
 RadioVisiondeDiosStereo.ni	Radio Vision de Dios Stereo
@@ -1849,7 +1861,6 @@ RakutenTVDramaMovies.es	Rakuten TV Drama Movies
 RakutenTVFamilyMovies.es	Rakuten TV Family Movies
 RalyTV.mx	Raly TV
 Rararadio.nl	Rararadio
-RasoulallahTv.ir	RasoulallahTv
 RAVEspanol.us	RAV Espanol
 RayTVHD.np	Ray TV HD
 RBTVJogja.id	RBTV Jogja
@@ -1910,7 +1921,6 @@ RotanaKhalijia.sa	Rotana Khalijia
 RoyaTV.jo	Roya TV
 RozeNews.pk	Roze News
 RRINet.id	RRI Net
-RT.ru	RT
 RTenEspanol.ru	RT en Espanol
 RTB.bf	RTB
 RTB3.bf	RTB 3
@@ -1926,12 +1936,10 @@ RTHKTV35.hk	RTHK TV 35
 RTI1.ci	RTI 1
 RTLSuper.de	RTL Super
 RTLup.de	RTLup
-RTMTV.it	RTM TV
 RTMPlus.cz	RTM+
 RTN.us	RTN
 RTNC.cd	RTNC
 RTNC3.cd	RTNC 3
-RTP.pe	RTP
 RTP2.pt	RTP 2
 RTPMemoria.pt	RTP Memoria
 RTRSplus.ba	RTRS plus
@@ -1972,8 +1980,8 @@ Ryzhiy.ru	Ryzhiy
 RZDTV.ru	RZD TV
 S4C.uk	S4C
 SaabTV.so	Saab TV
+Saang.in	Saang
 SABTV.pk	SAB TV
-SabanTV.tr	Saban TV
 SABC1.za	SABC 1
 SABC2.za	SABC 2
 SABC3.za	SABC 3
@@ -1985,33 +1993,33 @@ SaltoADE.nl	Salto ADE
 SaltoBrasaMusic.nl	Salto Brasa Music
 SalveTV.de	Salve TV
 SamaaTV.pk	Samaa TV
-SamarraTV.iq	Samarra TV
+SampitTV.id	Sampit TV
 SanIgnacioTV.hn	San Ignacio TV
 SanLuisPlus.ar	San Luis +
 SanPedroTV.ar	San Pedro TV
+SangajiTV.id	Sangaji TV
+SangkemTV.kh	Sangkem TV
 SantaCeciliaTV.br	Santa Cecilia TV
 Saphire.ru	Saphire
 Sarafan.ru	Sarafan
 SaraouniaTV.ne	Saraounia TV
 Saryarqa.kz	Saryarqa
 SathiyamTV.in	Sathiyam TV
-SavaneTV.bf	Savane TV
 SayareTV.ke	Sayare TV
 SBCTV.so	SBC TV
 SBN.mn	SBN
+SBS6Classics.nl	SBS6 Classics
 SBTCuiaba.br	SBT Cuiaba
-SBTInterior.br	SBT Interior
 SBTKids.br	SBT Kids
-SBTNacional.br	SBT Nacional
 SBTRondonopolis.br	SBT Rondonopolis
 SciFi.pl	Sci Fi
 SCTV.id	SCTV
+SCVTV.us	SCVTV
 SeaTV.lv	Sea TV
+SelaparangTV.id	Selaparang TV
 SemarangTV.id	Semarang TV
 Semei.kz	Semei
 SenalU.ar	Senal U
-SenJeunesTV.sn	SenJeunes TV
-SensacionCosta.cl	Sensacion Costa
 SeraphimTV.za	Seraphim TV
 SercanoTV.hn	Sercano TV
 SerieMax.ci	Serie Max
@@ -2045,6 +2053,7 @@ ShineStarTV.pk	Shine Star TV
 ShopLC.us	Shop LC
 ShopOnTV.ro	Shop On TV
 ShowdoMilhao.br	Show do Milhao
+ShowTV.tr	Show TV
 ShraddhaTV.lk	Shraddha TV
 ShuozhouNewsComprehensiveChannel.cn	Shuozhou News Comprehensive Channel
 SIC.pt	SIC
@@ -2060,7 +2069,6 @@ Simpang5TV.id	Simpang5 TV
 SindhTV.pk	Sindh TV
 SindhTVNews.pk	Sindh TV News
 SionTV.ar	Sion TV
-SIPSETVCUN81.mx	SIPSE TVCUN 8.1
 SirasaTV.lk	Sirasa TV
 SiriKannada.in	Siri Kannada
 SiriKannadaAllTime.in	Siri Kannada All Time
@@ -2078,6 +2086,7 @@ SkyNewsUrdu.pk	Sky News Urdu
 SkyNewsWeather.uk	Sky News Weather
 SkyRacing2.au	Sky Racing 2
 SkySportF1.de	Sky Sport F1
+SkySportF1.it	Sky Sport F1
 SkySportGolf.de	Sky Sport Golf
 SkySportMix.de	Sky Sport Mix
 SkySportNews.de	Sky Sport News
@@ -2103,11 +2112,8 @@ SolovyovLive.ru	Solovyov Live
 SoltvadkertiTelevizio.hu	Soltvadkerti Televizio
 SomaliNationalTV.so	Somali National TV
 SomosEntreRios.ar	Somos Entre Rios
-SomosTV.ve	Somos TV
 SONGTVRussia.ru	SONGTV Russia
-Sonovision.ec	Sonovision
 SonusFM.de	Sonus FM
-SonyAath.in	Sony Aath
 SonyCanalNovelas.us	Sony Canal Novelas
 SonyMovies.br	Sony Movies
 SooriyanTV.ca	Sooriyan TV
@@ -2115,7 +2121,6 @@ SOSDocteurTV.tg	SOS Docteur TV
 SoundcityTV.ng	Soundcity TV
 SoyonGegeeruulegchTV.mn	Soyon Gegeeruulegch TV
 Spas.ru	Spas
-SPCCanal15.bo	SPC Canal 15
 SpeedlineTV.bj	Speedline TV
 Sport.kg	Sport
 Sport1.sk	Sport 1
@@ -2139,6 +2144,8 @@ SportyTV.cz	Sporty TV
 SqalaTV.pe	Sqala TV
 SQCSCanal4.mx	SQCS Canal 4
 SRF.de	SRF
+SriwijayaTV.id	Sriwijaya TV
+StLuciePublicSchools.us	St Lucie Public Schools
 StarAsia.pk	Star Asia
 StarChannel.co	Star Channel
 StarChannel.pt	Star Channel
@@ -2155,17 +2162,20 @@ STARTAir.ru	START Air
 StartTriumf.ru	Start Triumf
 STARTWorld.ru	START World
 StarzEncoreSpanish.us	Starz Encore Spanish
-SteelbirdMusic.in	Steelbird Music
 StocktonGovTV.us	Stockton Gov TV
 StopklatkaTV.pl	Stopklatka TV
 StrykTV.us	Stryk TV
 STS.ru	STS
 STSkids.ru	STS kids
 STV.id	STV
+SucremantaTV.bo	Sucremanta TV
 SuldTV.mn	Suld TV
+SultraTV.id	Sultra TV
+SunSurya.in	Sun Surya
 SundanceTV.pl	Sundance TV
 SunoNewsHD.pk	Suno News HD
 SunuLabelTV.sn	SunuLabel TV
+SuperCanal.pe	Super Canal
 SuperChannel12.mx	Super Channel 12
 SuperJTVTeramo.it	Super J TV Teramo
 SuperPolsat.pl	Super Polsat
@@ -2218,7 +2228,6 @@ SzlagierTV.pl	Szlagier TV
 TSports.bd	T Sports
 TPlusE.ca	T+E
 T2Movies.ir	T2 Movies
-T5Satelital.ar	T5 Satelital
 T7.xk	T7
 T9.it	T9
 TA3.sk	TA3
@@ -2227,8 +2236,6 @@ TalkinLiveClassicsTV.us	Talkin Live Classics TV
 TanzaniaSafariChannel.tz	Tanzania Safari Channel
 Tapesh2.us	Tapesh 2
 TastemadeenEspanol.us	Tastemade en Espanol
-TATV.id	TATV
-TaurianovaTV.it	Taurianova TV
 TBC1.tz	TBC1
 TBC2.tz	TBC2
 TBCN.us	TBCN
@@ -2240,7 +2247,6 @@ TDMInformation.mo	TDM Information
 TDMOuMun.mo	TDM Ou Mun
 TDMSports.mo	TDM Sports
 TDMMacauSatellite.mo	TDM-Macau Satellite
-TDTMultimedia.bo	TDT Multimedia
 TDVTV.hn	TDV TV
 Teatr.ru	Teatr
 TeatroTV.it	Teatro TV
@@ -2253,7 +2259,6 @@ Telavision.hn	Telavision
 Tele1.tr	Tele 1
 TELE4Ojocaliente.mx	TELE 4 Ojocaliente
 TELE5.de	TELE 5
-TELE6.bo	TELE 6
 TeleAmiga.co	Tele Amiga
 TeleAntillas.do	Tele Antillas
 TeleCongo.cg	Tele Congo
@@ -2261,12 +2266,12 @@ TeleHaiti.ht	Tele Haiti
 TeleLiban.lb	Tele Liban
 TeleM1.ch	Tele M1
 TeleMB.be	Tele MB
+TeleMocoaCanal10.co	Tele Mocoa Canal 10
 TelePam.us	Tele Pam
 TelePegasoCatania.it	Tele Pegaso Catania
 TeleQuattro.it	Tele Quattro
 TeleRadioSciacca.it	Tele Radio Sciacca
 TeleSaltillo.mx	Tele Saltillo
-TeleUV.mx	Tele UV
 TeleVid.co	Tele Vid
 Tele5.pl	Tele5
 Teleacras.it	Teleacras
@@ -2274,7 +2279,6 @@ TeleantioquiaPlus.co	Teleantioquia Plus
 Telearuba.aw	Telearuba
 TeleBilbao.es	TeleBilbao
 Telebocono.ve	Telebocono
-Telebolivar.co	Telebolivar
 Telecanal.cl	Telecanal
 TelecaribePlus.co	Telecaribe Plus
 TeleCauquenes.cl	TeleCauquenes
@@ -2282,7 +2286,6 @@ Telecentro.ve	Telecentro
 Telecinco.ar	Telecinco
 TeleDanli.hn	TeleDanli
 TelefeBuenosAires.ar	Telefe Buenos Aires
-TelefeInternacional.ar	Telefe Internacional
 TelefeRosario.ar	Telefe Rosario
 Telefuturo.do	Telefuturo
 TeleGohelle.fr	TeleGohelle
@@ -2296,10 +2299,10 @@ Telelima.pe	Telelima
 Telemax.gt	Telemax
 Telemedellin.co	Telemedellin
 TelemediosCanal8.do	Telemedios Canal 8
+TeleMistretta.it	TeleMistretta
 TeleMIX.us	TeleMIX
 Telemolise.it	Telemolise
 teleMonteneve.it	teleMonteneve
-Telemotril.es	Telemotril
 TelemundoAlDia.us	Telemundo Al Dia
 TeleMusikSenegal.sn	TeleMusik Senegal
 Telenord.ar	Telenord
@@ -2317,11 +2320,9 @@ Telesucesos.ec	Telesucesos
 TelesudTrapani.it	Telesud Trapani
 TelesystemTV.pe	Telesystem TV
 TeletoonPlus.pl	Teletoon+
-Teleunion.do	Teleunion
 Teleuniverso.do	Teleuniverso
 Televallo.it	Televallo
 TeleVenezia.it	TeleVenezia
-TeleviaductoCanal14.do	Televiaducto Canal 14
 TelevisionComayaguaCanal40.hn	Television Comayagua Canal 40
 TelevisiondeSanVicente.es	Television de San Vicente
 TelevizePrerov.cz	Televize Prerov
@@ -2331,12 +2332,14 @@ TelevizijaUrslja.si	Televizija Urslja
 Televsesvit.ua	Televsesvit
 TelewizjaRelax.pl	Telewizja Relax
 TeleZuri.ch	TeleZuri
+TemeculaTV.us	Temecula TV
 TENCanal10.hn	TEN Canal 10
 TenSportsPakistan.pk	Ten Sports Pakistan
 TenGerTV.mn	TenGer TV
 Ternopil1.ua	Ternopil 1
 TERRA.ru	TERRA
 TerraViva.br	Terra Viva
+TeveColombia.co	TeveColombia
 Thaiban83.th	Thaiban 83
 Thanima.in	Thanima
 ThanthiOne.in	Thanthi One
@@ -2358,6 +2361,7 @@ TikTokRadioBrasil.br	TikTok Radio Brasil
 TimesNow.in	Times Now
 TISTV.ua	TIS TV
 TiszaTV.hu	Tisza TV
+TIVTelevision.ar	TIV Television
 TiVi5Monde.fr	TiVi5 Monde
 TJKTV2.tr	TJK TV 2
 TlaxcalaTV.mx	Tlaxcala TV
@@ -2367,7 +2371,6 @@ TMTV.mn	TM TV
 TM1TV.ml	TM1 TV
 TMT.tj	TMT
 TN.ar	TN
-TNE.cl	TNE
 TNH.ht	TNH
 TNLTV.lk	TNL TV
 TNN16.th	TNN16
@@ -2394,6 +2397,8 @@ TorococoTV.ve	Torococo TV
 TotalCrime.ca	Total Crime
 Totovision.gt	Totovision
 TR24Television.cm	TR24 Television
+TransTV.id	Trans TV
+Trans7.id	Trans7
 TransMedia.bo	TransMedia
 TransmediaTelevisionMorelia.mx	Transmedia Television Morelia
 TravelBoxBrazil.br	Travel Box Brazil
@@ -2405,13 +2410,15 @@ TribunaTV.sv	Tribuna TV
 Trigger.za	Trigger
 TrimedioTV.hu	Trimedio TV
 TrinityTV.tt	Trinity TV
-Triunfo969FM.pr	Triunfo 96.9 FM
 Trivision36.cr	Trivision 36
 Trivu.pe	Trivu
 TRKAleks.ua	TRK Aleks
 TRKIldana.ua	TRK Ildana
 TropicalMoonCumbiaTV.pa	Tropical Moon Cumbia TV
 TropicalMoonEventosTV.pa	Tropical Moon Eventos TV
+TRT1.tr	TRT 1
+TRT2.tr	TRT 2
+TRT3.tr	TRT 3
 TRTBelgesel.tr	TRT Belgesel
 TRTSpor.tr	TRT Spor
 True4U.th	True4U
@@ -2449,19 +2456,19 @@ TVArberia4Muzike.xk	TV Arberia 4 Muzike
 TVArberiaRetroHits.xk	TV Arberia Retro Hits
 TVAssembleiaCeara.br	TV Assembleia Ceara
 TVAssembleiaPiaui.br	TV Assembleia Piaui
-TVBahia.br	TV Bahia
 TVBahoriston.tj	TV Bahoriston
 TVBirigui.br	TV Birigui
 TVBrasil.br	TV Brasil
+TVBrasilOeste.br	TV Brasil Oeste
 TVBrezova.sk	TV Brezova
 TVBUAP.mx	TV BUAP
 TVBudakalasz.hu	TV Budakalasz
 TVCamara2.br	TV Camara 2
 TVCamaraSalvador.br	TV Camara Salvador
 TVCentr.ru	TV Centr
-TVCentro272HD.hn	TV Centro 27.2 HD
 TVCidadedePetropolis.br	TV Cidade de Petropolis
 TVCostaBrava.es	TV Costa Brava
+TVCRET.sv	TV CRET
 TVCuatro41.mx	TV Cuatro 4.1
 TVCuatro43.mx	TV Cuatro 4.3
 TVCuatro44.mx	TV Cuatro 4.4
@@ -2474,11 +2481,11 @@ TVDiarioMacapa.br	TV Diario Macapa
 TVDifusoraLeste.br	TV Difusora Leste
 TVDigitalBirigui.br	TV Digital Birigui
 TVDK.sk	TV DK
-TVDugaPlus.rs	TV Duga+
 TVEmpire.br	TV Empire
 TVEncontrodasAguas.br	TV Encontro das Aguas
 TVERA.mk	TV ERA
 TVFamilia.ve	TV Familia
+TVFlorencia.gt	TV Florencia
 TVFronteira.br	TV Fronteira
 TVFuturo.br	TV Futuro
 TVGideoes.br	TV Gideoes
@@ -2487,23 +2494,22 @@ TVGraoPara.br	TV Grao Para
 TVGuanajuato.mx	TV Guanajuato
 TVIndependencia.mx	TV Independencia
 TVInterlagos.br	TV Interlagos
-TVIpiales.co	TV Ipiales
 TVJurmala.lv	TV Jurmala
 TVKaliente.pe	TV Kaliente
 TVKulob.tj	TV Kulob
 TVLHospitalet.es	TV L'Hospitalet
 TVLiberdade.br	TV Liberdade
 TVLibertad.mx	TV Libertad
+TVLitoralRN.br	TV Litoral RN
 TVLocAll.sk	TV LocAll
 TVLux.be	TV Lux
 TVLux.sk	TV Lux
 TVMackenzie.br	TV Mackenzie
 TVMaldives.mv	TV Maldives
 TVMaria.gt	TV Maria
-TVMetropole.br	TV Metropole
+TVMu.id	TV Mu
 TVMyjava.sk	TV Myjava
 TVNatal.br	TV Natal
-TVNorteChiclayo.pe	TV Norte Chiclayo
 TVNOVA12.mk	TV NOVA 12
 TVOkazje.pl	TV Okazje
 TVOneGlobal.pk	TV One Global
@@ -2511,6 +2517,7 @@ TVOpoja.xk	TV Opoja
 TVPantanalMS.br	TV Pantanal MS
 TVParaense.br	TV Paraense
 TVParanaTurismo.br	TV Parana Turismo
+TVPirot.rs	TV Pirot
 TVPirveli.ge	TV Pirveli
 TVPoprad.sk	TV Poprad
 TVProfissao.br	TV Profissao
@@ -2629,7 +2636,6 @@ TVRS.it	TVRS
 TVRUSPlus.de	TVRUS+
 TVS.pl	TVS
 TVSFilmNoirNetwork.us	TVS Film Noir Network
-TVSTelevisionNetwork.us	TVS Television Network
 TVSAPublicChannel.us	TVSA Public Channel
 TVSNBeauty.au	TVSN Beauty
 TVT.pl	TVT
@@ -2638,13 +2644,13 @@ TVTZgorzelec.pl	TVT Zgorzelec
 TweedeKamerTilanuskamer.nl	Tweede Kamer: Tilanuskamer
 Twentyseven.it	Twentyseven
 TZiK.fr	TZiK
-UChannel.id	U Channel
 UACJTV.mx	UACJ-TV
 UBS.mn	UBS
 UchuTV.pe	Uchu TV
 UCL.uy	UCL
 UDGTV.mx	UDG TV
 UEBITVOnline.ec	UEBI TV Online
+UGTV.id	UGTV
 UlkeTV.tr	Ulke TV
 UlziiTV.mn	Ulzii TV
 UMAGTV.cl	UMAGTV
@@ -2668,13 +2674,13 @@ USILTV.pe	USIL TV
 UTV.ec	UTV
 UTV.ke	UTV
 UTVAfrica.ng	UTV Africa
-UVATV.do	UVA TV
 UvagutTV.ca	Uvagut TV
 Vgostyakhuskazki.ru	V gostyakh u skazki
 VSeries.se	V Series
 VSportGolf.se	V Sport Golf
 ValamTVDayro.in	Valam TV Dayro
 VallenatoInternacional.us	Vallenato Internacional
+VandeBharatNews.in	Vande Bharat News
 VantageClassic.ee	Vantage Classic
 VantageDance.ee	Vantage Dance
 VCAT.us	VCAT
@@ -2689,7 +2695,6 @@ VelvetSovetskoeKino.ru	Velvet. Sovetskoe Kino
 VelvetSvaty.ru	Velvet. Svaty
 VelvetWorldSeries.ru	Velvet. World Series
 VenusHD.pk	Venus HD
-VeoTelevision.co	Veo Television
 Vera24.ru	Vera 24
 VeraTV.it	Vera TV
 Verba.ru	Verba
@@ -2698,6 +2703,10 @@ ViaOccitanie.fr	ViaOccitanie
 ViasatExplore.ua	Viasat Explore
 ViasatHistory.hu	Viasat History
 ViasatHistory.tr	Viasat History
+ViasatKino.ua	Viasat Kino
+ViasatKinoAction.ua	Viasat Kino Action
+ViasatKinoComedy.ua	Viasat Kino Comedy
+ViasatKinoWorld.ua	Viasat Kino World
 ViasatNature.hu	Viasat Nature
 ViasatTrueCrime.pl	Viasat True Crime
 viaTelePaese.fr	viaTelePaese
@@ -2718,7 +2727,6 @@ VinhLongTV2.vn	Vinh Long TV 2
 VIOTV.sk	VIO TV
 VIPTV.aw	VIP TV
 Vision.pe	Vision
-Vision3000.do	Vision 3000
 VissaTV.in	Vissa TV
 VisualRadio.it	Visual Radio
 VitalDrive.ru	Vital Drive
@@ -2729,7 +2737,6 @@ ViveTV.co	Vive TV
 VoktaTV.bd	Vokta TV
 VolgyhidTV.hu	Volgyhid TV
 VosTV.ni	Vos TV
-VosyTV.ec	Vos y TV
 VouliTV.cy	Vouli TV
 VOXMusicTV.pl	VOX Music TV
 Voxup.de	Voxup
@@ -2752,14 +2759,14 @@ WasebTV.pk	Waseb TV
 WeddingTV.it	Wedding TV
 WEST.pe	WEST
 WholeWordTV.ng	Whole Word TV
+WillametteFallsMediaCenter.us	Willamette Falls Media Center
 WilliamsTV.hu	Williams TV
 Willow.us	Willow
 WIPRTV61.pr	WIPR-TV 6.1
-WiseHumanTv.ir	WiseHumanTv
 WITN22.us	WITN22
 WOWTV.sv	WOW TV
-WOXTV.us	WOX TV
 WPTV.pl	WP TV
+WPLG101.us	WPLG 10.1
 WTVCanal20.ni	WTV Canal 20
 XamaTV.ar	Xama TV
 XEJTDT.mx	XEJ-TDT
@@ -2774,12 +2781,14 @@ XTOTV.bo	XTOTV
 XuzhouEconomicLifeChannel.cn	Xuzhou Economic Life Channel
 YanbianSatelliteTV.cn	Yanbian Satellite TV
 YES.mv	YES
+YichangSanxiaGeneralChannel.cn	Yichang Sanxia General Channel
+YichangSanxiaTravelLifeChannel.cn	Yichang Sanxia Travel & Life Channel
 YleX.fi	YleX
 YobeTV.ng	Yobe TV
 YouManCartoonChannel.cn	You Man Cartoon Channel
-YOUNIBMediaTV.ke	YOUNIB Media TV
 YourTimeTV.ir	YourTime TV
 YTN.kr	YTN
+Yuma77.us	Yuma77
 YunnanSatelliteTV.cn	Yunnan Satellite TV
 Z.ua	Z
 ZaracayTV.ec	Zaracay TV
@@ -2801,7 +2810,6 @@ ZhejiangSatelliteTV.cn	Zhejiang Satellite TV
 ZhivayaPlaneta.ru	Zhivaya Planeta
 Zhivi.ru	Zhivi!
 ZincNombreTV.do	Zinc Nombre TV
-ZindagiTV.pk	Zindagi TV
 ZonaMusicTV.cr	Zona Music TV
 ZonaPlayTV.cl	Zona Play TV
 ZooTV.ru	Zoo TV
